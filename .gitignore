@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+
+# Paquetes compilados / temporales
+CapturG_Windows.zip
+*.tmp
+*.log
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
